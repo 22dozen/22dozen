@@ -104,19 +104,33 @@ Building modern Discord infrastructure, automation, and powerful server manageme
 
 ---
 
-## `04 / GITHUB ANALYTICS`
+
+## `$ 04 / GITHUB ANALYTICS`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dozen&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B69AFF&icon_color=9B70FF&text_color=CDD6F4&rank_icon=github" />
+<img
+  src="https://github-readme-stats.vercel.app/api?username=22dozen&custom_title=22dozen%27s%20GitHub%20Statistics&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8957e5&text_color=c9d1d9&rank_icon=github"
+  width="49%"
+  alt="22dozen GitHub Statistics"
+/>
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=dozen&theme=transparent&hide_border=true&ring=B69AFF&fire=9B70FF&currStreakLabel=B69AFF&sideLabels=CDD6F4&dates=8585A5" />
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=22dozen&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9"
+  width="49%"
+  alt="22dozen Most Used Languages"
+/>
 
 <br/><br/>
 
-<img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dozen&theme=github_dark" />
+<img
+  src="https://github-readme-streak-stats.herokuapp.com/?user=22dozen&theme=transparent&hide_border=true&background=0D1117&stroke=8957e5&ring=a78bfa&fire=8957e5&currStreakLabel=a78bfa"
+  width="90%"
+  alt="22dozen GitHub Contribution Streak"
+/>
 
 </div>
+
 
 ---
 
